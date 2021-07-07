@@ -1,1 +1,1 @@
-_Thanks to all [contributors](https://github.com/Gamerminze/status/graphs/contributors) who keep the project working & alive!_
+_Thanks to all [contributors](https://github.com/Gamerminze/status/graphs/contributors) who keep the project working & alive! <3_
