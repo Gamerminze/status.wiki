@@ -3,5 +3,5 @@
 This is the wiki for the server-status page of Gamerminze.  
 Anything releated to contributing to the project, discovering it for yourself or how the project is structured overall will be documented here!
 
-* ### [Structur](https://github.com/Gamerminze/status/wiki/Structur)
+* ### [Structure](https://github.com/Gamerminze/status/wiki/Structure)
 * ### [Contributing](https://github.com/Gamerminze/status/wiki/Contributing)
