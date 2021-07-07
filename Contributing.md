@@ -1,5 +1,5 @@
 First of all, thank you for coming here! It means a lot to us that you are interested in contributing to our project.  
-There are actually many ways to contribute to our project:
+There are actually many ways to contribute:
 
 ## Issues
 First of all, there is the possibility to write & answer issues.  
