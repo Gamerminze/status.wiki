@@ -10,4 +10,4 @@ This is due to passwords & tokens stumbling throughout the code in cleartext and
 What you basically need to know is, that the back end communicates with an API from UptimeRobot which holds all additional server-status information.
 
 # Still questions?
-You can contact the [Jannes](https://github.com/95111) (the main developer of our project) directly, or just write an email to [mail@gamerminze.de](mailto:mail@gamerminze.de)!
+You can contact [Jannes](https://github.com/95111) (the main developer of our project) directly, or just write an email to [mail@gamerminze.de](mailto:mail@gamerminze.de)!
