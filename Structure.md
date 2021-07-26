@@ -5,9 +5,8 @@ We use [VueJS](https://vuejs.org/) together with [Vuetify](https://vuetifyjs.com
 Trying to keep the code clean, we structure it in components and use clear naming, to make contributing as easy as possible.
 
 ## Back-End
-News: Our backend is now open-source, too! It will soonly be on our GitHub page, but for now it is available under Jannes account!  
-You can find it [here](https://github.com/95111/api)!  
-The important part for the Gamerminze server-status request is in "/routes/uptimeRobot.js"!
+News: You can now have a look at the request used for getting the monitor data!
+You can find it [here](https://gist.github.com/95111/7af44ecf0ce0812721028fe245bbcd58)!
 
 # Still questions?
 You can contact [Jannes](https://github.com/95111) (the main developer of our project) directly, or just write an email to [mail@gamerminze.de](mailto:mail@gamerminze.de)!
